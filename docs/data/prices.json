@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:49:28+00:00",
+  "generated_at": "2026-12-24T12:14:14+00:00",
   "products": [
     {
       "id": "xgimi-elfin-flip-4k",
@@ -8,7 +8,7 @@
       "best_price_cents": 99900,
       "best_shop": "XGIMI Hersteller-Shop",
       "best_url": "https://de.xgimi.com/products/elfin-flip-4k",
-      "last_success_at": "2026-12-23T23:49:28+00:00",
+      "last_success_at": "2026-12-24T12:14:14+00:00",
       "fresh": true,
       "offers": [
         {
@@ -71,12 +71,17 @@
       "best_price_cents": 119900,
       "best_shop": "Samsung Hersteller-Shop",
       "best_url": "https://www.samsung.com/de/projectors/the-freestyle/the-freestyle-sp-lff3hlaxxxe/",
-      "last_success_at": "2026-12-23T19:14:45+00:00",
-      "fresh": false,
-      "offers": [],
+      "last_success_at": "2026-12-24T12:14:14+00:00",
+      "fresh": true,
+      "offers": [
+        {
+          "shop": "Samsung Hersteller-Shop",
+          "price_cents": 119900,
+          "url": "https://www.samsung.com/de/projectors/the-freestyle/the-freestyle-sp-lff3hlaxxxe/"
+        }
+      ],
       "errors": [
-        "idealo: robots.txt unklar (403).",
-        "Samsung Hersteller-Shop: robots.txt unklar (403)."
+        "idealo: robots.txt unklar (403)."
       ]
     },
     {
@@ -86,7 +91,7 @@
       "best_price_cents": 2999,
       "best_shop": "PLAYMOBIL Hersteller-Shop",
       "best_url": "https://www.playmobil.com/de-de/esa--mars-erkundungsrover/72012.html",
-      "last_success_at": "2026-12-23T23:49:28+00:00",
+      "last_success_at": "2026-12-24T12:14:14+00:00",
       "fresh": true,
       "offers": [
         {
@@ -106,7 +111,7 @@
       "best_price_cents": 24900,
       "best_shop": "Apple Store",
       "best_url": "https://www.apple.com/de/shop/buy-airpods/airpods-pro-3",
-      "last_success_at": "2026-12-23T23:49:28+00:00",
+      "last_success_at": "2026-12-24T12:14:14+00:00",
       "fresh": true,
       "offers": [
         {
@@ -137,10 +142,6 @@
   "history": {
     "xgimi-elfin-flip-4k": [
       {
-        "time": "2026-12-11T12:22:39+00:00",
-        "price_cents": 74400
-      },
-      {
         "time": "2026-12-11T14:16:06+00:00",
         "price_cents": 74400
       },
@@ -854,6 +855,10 @@
       },
       {
         "time": "2026-12-23T23:49:28+00:00",
+        "price_cents": 99900
+      },
+      {
+        "time": "2026-12-24T12:14:14+00:00",
         "price_cents": 99900
       }
     ],
@@ -862,10 +867,6 @@
     "playmobil-9489-mars-erkundungsfahrzeug": [],
     "samsung-the-freestyle-plus-sp-lff3hlax": [
       {
-        "time": "2026-12-11T08:55:39+00:00",
-        "price_cents": 120900
-      },
-      {
         "time": "2026-12-11T10:40:52+00:00",
         "price_cents": 120900
       },
@@ -1579,15 +1580,15 @@
       },
       {
         "time": "2026-12-23T19:14:45+00:00",
+        "price_cents": 119900
+      },
+      {
+        "time": "2026-12-24T12:14:14+00:00",
         "price_cents": 119900
       }
     ],
     "playmobil-72012-esa-mars-rover": [
       {
-        "time": "2026-12-11T12:22:39+00:00",
-        "price_cents": 2999
-      },
-      {
         "time": "2026-12-11T14:16:06+00:00",
         "price_cents": 2999
       },
@@ -2302,13 +2303,13 @@
       {
         "time": "2026-12-23T23:49:28+00:00",
         "price_cents": 2999
+      },
+      {
+        "time": "2026-12-24T12:14:14+00:00",
+        "price_cents": 2999
       }
     ],
     "apple-airpods-pro-3": [
-      {
-        "time": "2026-12-11T08:55:39+00:00",
-        "price_cents": 24900
-      },
       {
         "time": "2026-12-11T10:40:52+00:00",
         "price_cents": 24900
@@ -3023,6 +3024,10 @@
       },
       {
         "time": "2026-12-23T23:49:28+00:00",
+        "price_cents": 24900
+      },
+      {
+        "time": "2026-12-24T12:14:14+00:00",
         "price_cents": 24900
       }
     ],
@@ -3042,8 +3047,8 @@
   ],
   "summary": {
     "checked": 13,
-    "successful": 3,
-    "failed": 10
+    "successful": 4,
+    "failed": 9
   },
   "notice": "Nur Preise aus erfolgreich auslesbaren Produktlinks; keine Versandkosten oder Marktpreisgarantie."
 }
